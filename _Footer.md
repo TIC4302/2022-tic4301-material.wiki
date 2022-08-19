@@ -1,1 +1,1 @@
-Information Security Practicum I
+TIC4301 - Information Security Practicum I
