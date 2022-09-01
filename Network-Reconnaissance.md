@@ -24,9 +24,9 @@ You should see the response, as shown below.
   ```
   ![ipconfig-output](img/win-ipconfig-output.png)
 * Click on the magnifying glass icon, Type **FIREWALL**, In the Search results, click "Windows Firewall", as shown below.
-
+  ![win-firewall](img/win-firewall.png)
 * In the **Windows Firewall** window, on the left side, click "Turn Windows Firewall on or off". Check both of the boxes "Turn off Windows Firewall (not recommended)", as shown below. and Click **OK**.
-
+  ![win-firewall-off](img/win-firewall-off.png)
 
 * On your Kali Linux desktop, at the top click the Terminal icon, to open a Terminal window.
 
@@ -35,6 +35,7 @@ You should see the response, as shown below.
   ping 192.168.33.10
   ```
   After a few seconds, press Ctrl+C to stop the pings.
+  ![ping-output](img/ping-output.png)
 
 ### Configuring Network Services
 * At the lower left of the Windows desktop, click on the search icon. Type **Control Panel** and Open Control Panel.
@@ -52,11 +53,11 @@ You should see the response, as shown below.
 * In the "Features" box, click **Next**.
 * In the "Remote Desktop services" box, click **Next**.
 * In the "Select role services" box, check "Remote Desktop Session Host", as shown below.
-
-
-* A box pops up, asking "Add features that are required for Remote Desktop Session Host?". Click "Add Features".
+  ![win-services](img/win-services.png)
 * In the "Select role services" box, click **Next**.
 * In the "DNS Server" box, click **Next**.
+* A box pops up, asking "Add features that are required for Remote Desktop Session Host?". Click "Add Features".
+  ![win-services-remote](img/win-services-remote.png)
 * In the "Confirm installation selections" box, click **Install**. Wait for the "Installation progress" to finish, as shown below. Then click **Close**.
 
 
