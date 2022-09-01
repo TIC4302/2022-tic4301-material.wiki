@@ -75,6 +75,7 @@ You should see the response, as shown below.
 
 * In the Windows desktop, click the search icon and Type **FIREWALL**. In the search results, click "Windows Firewall". In the Windows Firewall window, on the left side, click "Turn Windows Firewall on or off".
   Check both of the buttons "Turn on Windows Firewall", and both the boxes labelled "Block all incoming connections...", as shown below. Click **OK**.
+  ![win-firewall-on](img/win-firewall-on.png)
 
 * In your Kali machine, in a Terminal window, execute this command, _[Note: Use IP address of your Windows Server 2016 machine]_
   ```
@@ -83,7 +84,7 @@ You should see the response, as shown below.
 
 * In your Kali machine, in a Terminal window, execute this command to discover all the services in the server behind a firewall, _[Note: Use IP address of your Windows Server 2016 machine]_
   ```
-  nmap -sT 192.168.33.10
+  nmap -sS 192.168.33.10
   ```
 
 * * In your Kali machine, in a Terminal window, execute this command to discover the operating system of the server behind a firewall, _[Note: Use IP address of your Windows Server 2016 machine]_
