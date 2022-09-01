@@ -92,3 +92,5 @@ You should see the response, as shown below.
   nmap -O 192.168.33.10
   ```
 
+## References
+* [nmap-cheatsheet](https://www.stationx.net/nmap-cheat-sheet/)

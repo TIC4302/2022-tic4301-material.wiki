@@ -17,7 +17,6 @@
   ![ls--help-output](img/ls--help-output.png)
   > Alternatiely `man ls` This shows you a long, technical, and very confusing manual page about "ls" as shown below. This type of help is almost completely useless for beginners--it provides far too much information. Press `q` to exit
 
-Reference: https://linuxopsys.com/topics/linux-ls-command
 
 ### Editing Files
 * `nano file1` Nano opens, as shown below. Nano is a very simple text editor, like Notepad without the mouse. 
@@ -75,3 +74,6 @@ done
   ![ifconfig](img/ifconfig-output.png)
 * `ping [google.com](http://google.com/)` Execute the command to test your Internet connection
   ![ping](img/ping-output.png)
+
+## References
+* [linux-commands](https://linuxopsys.com/guide-on-linux-commands)

@@ -48,3 +48,6 @@
   su root
   ```
   ![linux-escalated](img/linux-escalated.png)
+
+## References
+* [Privilege Escalation Techniques](https://delinea.com/blog/linux-privilege-escalation)
