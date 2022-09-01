@@ -15,14 +15,14 @@
   ```
   ping google.com
   ```
-
+  ![ping-output](img/win-ping-output.png)
 You should see the response, as shown below. 
 
 * In the Command Prompt window, execute this command, and find your IP address, as shown below.as shown below.
   ```
   ipconfig
   ```
-
+  ![ipconfig-output](img/win-ipconfig-output.png)
 * Click on the magnifying glass icon, Type **FIREWALL**, In the Search results, click "Windows Firewall", as shown below.
 
 * In the **Windows Firewall** window, on the left side, click "Turn Windows Firewall on or off". Check both of the boxes "Turn off Windows Firewall (not recommended)", as shown below. and Click **OK**.
