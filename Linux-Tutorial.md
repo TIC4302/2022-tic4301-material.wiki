@@ -1,5 +1,5 @@
 ## Lab Setup
-* Navigate to the course repository tic4301\Week-1 and enter the command
+* Navigate to the course repository `2022-tic4301-material` and enter the command
   ```
   vagrant up
   ```
