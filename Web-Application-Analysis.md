@@ -3,7 +3,8 @@
 * **FoxyProxy** - FoxyProxy is an advanced proxy management tool that is used for redirecting HTTP requests from Firefox to BurpSuite for analysis
 * **Wapplyzer** - Wapplyzer is used for identifying the technology stack used in web applications
 * **RetireJS** - RetireJS is used for scanning websites for any known vulnerabilities in Javascript (JS) libraries used in the application <br>
-*Optional*
+  
+***Optional***
 * **Cookie Editor** - Cookie-Editor allows you to create, edit and delete a cookie for the web applications.
     
 ## Enumeration 
