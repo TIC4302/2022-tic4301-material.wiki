@@ -166,3 +166,6 @@ The other tabs in the Burpsuite are
 
 ### Broken Access Control
 
+## References
+* [OWASP ZAP DVWA](https://www.zaproxy.org/faq/details/setting-up-zap-to-test-dvwa/)
+* [Burp Suite Pentesting Methodology](https://portswigger.net/burp/documentation/desktop/penetration-testing)
