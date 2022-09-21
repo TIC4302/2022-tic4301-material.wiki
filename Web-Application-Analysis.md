@@ -2,7 +2,7 @@
 ### Useful Extensions
 * **FoxyProxy** - FoxyProxy is an advanced proxy management tool that is used for redirecting HTTP requests from Firefox to BurpSuite for analysis
 * **Wapplyzer** - Wapplyzer is used for identifying the technology stack used in web applications
-* **RetireJS** - RetireJS is used for scanning websites for any known vulnerabilities in Javascript (JS) libraries used in the application
+* **RetireJS** - RetireJS is used for scanning websites for any known vulnerabilities in Javascript (JS) libraries used in the application <br>
 *Optional*
 * **Cookie Editor** - Cookie-Editor allows you to create, edit and delete a cookie for the web applications.
     
@@ -21,11 +21,11 @@ dirsearch -u http://192.168.56.110:8080 -x 403,404
 
 ### OWASP ZAP
 **Configuring ZAP Setup**
-* Launch ZAP and Click on the `+` tab to open up the scripts tab
-  ![zap-scripts](img/zap-scripts.png)
+* Launch ZAP and Click on the `+` tab to open up the scripts tab<br>
+  ![zap-scripts](img/zap-scripts.png)<br>
 
-  Right click on **Authentication** row and select **New Script**
-  ![zap--auth-script](img/zap-auth-script.png)
+  Right click on **Authentication** row and select **New Script**<br>
+  ![zap--auth-script](img/zap-auth-script.png)<br>
 
   Fill in the dialog box with information given below. The click on **Save**.
   - Script Name: **DVWA Auth**
@@ -88,9 +88,9 @@ dirsearch -u http://192.168.56.110:8080 -x 403,404
     return '';
   }
   ```
-* Go back to the **Sites** tab and double click on **Default Context** to bring up the Context dialog box
-  ![zap-context](img/zap-context.png)
- Click on the **Add** button and enter in the context `\Qhttp://192.168.56.110:8080/\E.*`which is a regular expression. Click the **Add** button
+* Go back to the **Sites** tab and double click on **Default Context** to bring up the Context dialog box <br>
+  ![zap-context](img/zap-context.png) <br>
+ Click on the **Add** button and enter in the context `\Qhttp://192.168.56.110:8080/\E.*`which is a regular expression andClick the **Add** button
 
 * Similarly Go to **Exclude from Context** and add in the 3 entries as shown below
   ```
@@ -150,9 +150,6 @@ The other tabs in the Burpsuite are
 * **Repeater**: It is used to control and divert all requests for inspection and replay attacks.
 * **Comparer** and **decoder**: Both are utilized for misc purposes during a penetration test for example to compare request/responses, URLencode/decode and Base64 encode operations.
 * **Extender**: Allows to easily install cusotm plugins to get customize the functionality of burpsuite.
-
-  
-
 
 ## Common Web Vulnerabilities
 
