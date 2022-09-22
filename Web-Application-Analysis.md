@@ -154,7 +154,7 @@ The other tabs in the Burpsuite are
 
 ## Common Web Vulnerabilities
 
-**File Upload**
+### File Upload
 File upload vulnerabilities are when a web server allows users to upload files to its filesystem without sufficiently validating things like their name, type, contents, or size. Failing to properly enforce restrictions on these could mean that even a basic image upload function can be used to upload arbitrary and potentially dangerous files instead. 
 
 **Tutorial**
@@ -174,7 +174,7 @@ File upload vulnerabilities are when a web server allows users to upload files t
 * Enter the URL `http://192.168.56.110:8080/vulnerabilities/hackable/uploads/php-shell.php` and observe that our file is executed in the server and we have received a reverse connection in the terminal<br>
   ![dvwa-rev-shell](img/dvwa-rev-shell.png)
 
-**Cross-Site Scripting (XSS)** <br>
+### Cross-Site Scripting (XSS)
 Cross-site scripting (also known as XSS) is a web security vulnerability that allows an attacker to compromise the interactions that users have with a vulnerable application. It allows an attacker to circumvent the same origin policy, which is designed to segregate different websites from each other. <br>
 
 There are three main types of XSS attacks. These are:
@@ -195,7 +195,7 @@ XSS Payload list: [Payload-list](https://raw.githubusercontent.com/payloadbox/xs
   * Notice that when we visit the page `http://192.168.33.110:8080/vulnerabilities/xss_r/` the alert window pop up. Since our malicious input is stored in the web application it is called Stored XSS.<br>
   ![dvwa-s-xss](img/dvwa-s-xss.png)
   
-**SQL Injection**
+### SQL Injection
 SQL injection (SQLi) is a web security vulnerability that allows an attacker to interfere with the queries that an application makes to its database. It generally allows an attacker to view data that they are not normally able to retrieve. This might include data belonging to other users, or any other data that the application itself is able to access.
 
 SQL Injection Payload list: [Payload-list](https://raw.githubusercontent.com/payloadbox/sql-injection-payload-list/master/Intruder/exploit/Auth_Bypass.txt)
@@ -239,7 +239,7 @@ Blind SQL injection arises when an application is vulnerable to SQL injection, b
 The database name is **dvwa**
 
 
-# Extra Mile (Not Assignemnt)
+# Extra Mile (Not Assignment)
 Enter the url `http://192.168.56.110:3000` to access the Juice shop web application (Intentionally designed vulnerable web application). Identify the vulnerabilities and exploit them for practicing on modren web application vulnerabilities. 
 
 * Walkthrough available [here](https://pwning.owasp-juice.shop/appendix/solutions.html) for juice shop vulnerabilities
