@@ -4,3 +4,4 @@
 * [Network Analysis](https://github.com/TIC4302/2022-tic4301-material/wiki/Network-Analysis)
 * [Privilege Escalation](https://github.com/TIC4302/2022-tic4301-material/wiki/Privilege-Escalation)
 * [Web Application Analysis](https://github.com/TIC4302/2022-tic4301-material/wiki/Web-Application-Analysis)
+* [Exploit Development & AV Evasion](https://github.com/TIC4302/2022-tic4301-material/wiki/Web-Application-Analysis)
